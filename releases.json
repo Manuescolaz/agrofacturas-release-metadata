@@ -2,9 +2,27 @@
   "schema_version": 1,
   "_que_es": "Metadatos PÚBLICOS y SANEADOS de las versiones de Agrofacturas. No contiene código, paquetes, enlaces de descarga ni datos de ningún cliente.",
   "producto": "agrofacturas",
-  "generado": "2026-12-15T10:37:38.239Z",
-  "latest": "1.1.9",
+  "generado": "2026-12-15T13:41:38.228Z",
+  "latest": "1.1.10",
   "releases": [
+    {
+      "version": "1.1.10",
+      "published_at": "2026-12-15T13:41:13Z",
+      "title": "Versión 1.1.10",
+      "notes": [
+        "## Nuevo",
+        "- [vida-laboral] **Modelos de Hacienda** en Organismos: se consulta y descarga el justificante de lo ya presentado (no se presenta nada). Modelos IVA (303 por trimestre, 390 y 347), Retenciones (111, 115, 123 y 216 por trimestre, con sus resúmenes 190, 180, 193 y 296) y Sociedades (202 por pago y 200). Se sacan a las personas con su certificado y a las empresas con el certificado de su representante. Un periodo que todavía no ha terminado no sale, y lo que no se presentó sale «No consta».",
+        "- [vida-laboral] Filtros Fiscal (las de Maestros › Empresas, de fábrica), Fiscal - Sociedades, Fiscal - Directas y Certificado caducado, y pastillas «En estudio» y «Error».",
+        "## Mejoras",
+        "- [general] **Visor de documentos**: se ensancha arrastrando su borde izquierdo (doble clic vuelve al tamaño normal) y el documento sigue al borde sin saltos.",
+        "- [vida-laboral] «Documentación organismos» pasa a llamarse **Organismos**, con un icono nuevo.",
+        "- [vida-laboral] La descarga en curso se ve como al procesar o exportar: barra con un segmento por documento (verde, naranja si no consta, rojo si falla), contador en el menú y la fila que se está descargando marcada en la tabla.",
+        "- [vida-laboral] La pantalla carga más rápido: ya no espera a leer los certificados de Windows ni al ERP.",
+        "- [vida-laboral] Confirmación más corta cuando se marcan muchos documentos, la columna Persona con nombre y apellidos, fechas más cortas y una fila con el certificado caducado lo dice junto al NIF.",
+        "- [vida-laboral] En «Modelos» solo salen quienes tienen el certificado instalado; las columnas del Impuesto de Sociedades no salen a personas ni comunidades de bienes.",
+        "Pruebas: 1.571 pruebas automáticas (las 3 que fallaron con el equipo cargado pasan al repetirlas solas); integración con el ERP saltada (carpeta de release sin ERP configurado); instalador de Windows probado (instalación, DEMO y desinstalación)."
+      ]
+    },
     {
       "version": "1.1.9",
       "published_at": "2026-12-15T10:37:19Z",
