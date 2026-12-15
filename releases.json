@@ -2,7 +2,7 @@
   "schema_version": 1,
   "_que_es": "Metadatos PÚBLICOS y SANEADOS de las versiones de Agrofacturas. No contiene código, paquetes, enlaces de descarga ni datos de ningún cliente.",
   "producto": "agrofacturas",
-  "generado": "2026-12-15T10:37:28.175Z",
+  "generado": "2026-12-15T10:37:38.239Z",
   "latest": "1.1.9",
   "releases": [
     {
@@ -17,7 +17,7 @@
         "- [albaranes] **Albaranes de compra**: lee los PDF de las carpetas de albaranes del correo, los identifica con los albaranes del ERP (texto del PDF, reconocimiento de texto de Windows y, solo si hace falta, la IA) y los archiva con su nombre. Incluye asignar a mano, duplicados, hojas sin número, girar hojas, conservar los que no están en el ERP, comprobación con el repositorio documental y una pantalla de estadísticas.",
         "- **Listas de control** (CONTABILIDAD): cuadrículas de comprobaciones por empresa que llevan varias personas a la vez, empezando por el cierre del ejercicio; con periodos anuales, trimestrales o por rango, comentarios, documentos e historial.",
         "- **Notificaciones** (CONTABILIDAD): requerimientos y notificaciones de organismos por socio, con fecha límite calculada en días hábiles, hitos, documentos y justificantes.",
-        "- **Resumen IVA** (INFORMES): sustituye al Excel del resumen de IVA. Se suben los informes de totales de IVA en bloque, se leen solos (también escaneados), se contrastan con el 303 del ERP y se calcula la compensación entre trimestres. Exporta a Excel con la forma del libro de siempre.",
+        "- [general] **Resumen IVA** (INFORMES): sustituye al Excel del resumen de IVA. Se suben los informes de totales de IVA en bloque, se leen solos (también escaneados), se contrastan con el 303 del ERP y se calcula la compensación entre trimestres. Exporta a Excel con la forma del libro de siempre.",
         "- [ficha-socio] **Ficha de socio** (INFORMES): libro registro de socios y aportaciones al capital, en pantalla, PDF y Excel, con importación del libro de socios.",
         "- [erp] **Facturas de la cooperativa**: el programa recoge de la carpeta del ERP las facturas entre la cooperativa y sus empresas y las añade ya terminadas, de solo lectura y sin exportarlas. Pantalla de seguimiento en ADMIN.",
         "- **Correcciones** (ADMIN): qué propone el programa al leer cada factura y qué se corrige después, por campo, proveedor y usuario.",
@@ -39,7 +39,7 @@
         "- [erp] «Contabilizar esta factura» no siempre exportaba y podía perder el aviso de duplicado.",
         "- [erp] El signo del IVA en las facturas de la cooperativa.",
         "- El canal en directo del panel no se abría si se cargaba la página antes de iniciar sesión.",
-        "- La barra de exportación marcaba en rojo lo que solo estaba por revisar.",
+        "- [erp] La barra de exportación marcaba en rojo lo que solo estaba por revisar.",
         "- [whatsapp] Al vincular el móvil ya no se importan los mensajes anteriores a la vinculación.",
         "## Antes de actualizar",
         "- **WhatsApp usa una versión nueva de su librería (Baileys 7.2.1).** El actualizador conserva las librerías instaladas, así que en los equipos con WhatsApp hay que ejecutar `npm install` en la carpeta `bot` después de actualizar y reiniciar el programa.",
