@@ -2,9 +2,26 @@
   "schema_version": 1,
   "_que_es": "Metadatos PÚBLICOS y SANEADOS de las versiones de Agrofacturas. No contiene código, paquetes, enlaces de descarga ni datos de ningún cliente.",
   "producto": "agrofacturas",
-  "generado": "2026-12-15T13:41:38.228Z",
-  "latest": "1.1.10",
+  "generado": "2026-12-16T09:30:02.934Z",
+  "latest": "1.1.11",
   "releases": [
+    {
+      "version": "1.1.11",
+      "published_at": "2026-12-16T09:29:46Z",
+      "title": "Versión 1.1.11",
+      "notes": [
+        "## Nuevo",
+        "- [vida-laboral] **CIRBE del Banco de España** en Organismos, como tercer modo junto a Modelos e Información fiscal: una columna por mes del año elegido. Se pide el mes con el certificado de cada persona o empresa y, cuando llega el aviso del Banco de España al buzón de las facturas, los informes se descargan solos. Los dos informes de riesgos (detallado y agregado) van juntos en un PDF y el de AnaCredit aparte. A las personas el Banco de España les pide la fecha de nacimiento, que sale del listado de unidades familiares.",
+        "- [vida-laboral] Las sociedades también sacan los certificados de **estar al corriente** con la Seguridad Social y con Hacienda, con el certificado de su representante.",
+        "## Mejoras",
+        "- [vida-laboral] El listado de unidades familiares guarda la fecha de nacimiento si la trae.",
+        "- [albaranes] La comprobación con el repositorio documental pide solo los documentos nuevos: menos carga para el ERP.",
+        "- [general] Con la barra lateral plegada, el botón para desplegarla va arriba del todo y se queda fijo al desplazar los iconos.",
+        "## Antes de actualizar",
+        "- La CIRBE necesita **Git para Windows** instalado en el equipo donde corre el programa (usa su curl). Sin él, la pantalla lo dice y no pide nada; el resto del programa funciona igual.",
+        "Pruebas: 1.584 pruebas automáticas, todas bien; integración con el ERP saltada (carpeta de release sin ERP configurado); instalador de Windows probado (instalación, DEMO y desinstalación)."
+      ]
+    },
     {
       "version": "1.1.10",
       "published_at": "2026-12-15T13:41:13Z",
