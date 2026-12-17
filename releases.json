@@ -2,9 +2,29 @@
   "schema_version": 1,
   "_que_es": "Metadatos PÚBLICOS y SANEADOS de las versiones de Agrofacturas. No contiene código, paquetes, enlaces de descarga ni datos de ningún cliente.",
   "producto": "agrofacturas",
-  "generado": "2026-12-16T09:30:02.934Z",
-  "latest": "1.1.11",
+  "generado": "2026-12-17T13:03:58.759Z",
+  "latest": "1.1.12",
   "releases": [
+    {
+      "version": "1.1.12",
+      "published_at": "2026-12-17T12:25:12Z",
+      "title": "Versión 1.1.12",
+      "notes": [
+        "## Nuevo",
+        "- [general] **Asistente de configuración renovado**: una columna con los pasos (se puede volver a uno ya hecho), barra de progreso y aspecto limpio que sigue el tema elegido. Intro avanza y Esc cierra.",
+        "- [general] **El asistente pregunta lo que faltaba**: nombre y población de la organización, módulos, modelo de IA, conexión con el ERP (con botón para probarla) y carpetas de copias y socios. Los pasos siguen a los módulos marcados, y la DEMO no pregunta por nada del exterior.",
+        "- [general] **Resumen al final del asistente** con lo que queda listo, lo pendiente y lo apagado; avisa si hace falta reiniciar.",
+        "## Mejoras",
+        "- [general] **Volver a pasar por el asistente ya no borra nada**: cada paso se abre con lo configurado y las contraseñas guardadas se conservan si la casilla se deja vacía.",
+        "- [general] **Crear la primera empresa desde el asistente funciona**: el nº de empresa (2 o 3 cifras) es obligatorio y un error del servidor ya no se da por guardado. Volver al paso corrige la empresa creada en vez de crear otra.",
+        "- [whatsapp] **Una sola reacción**: 👍 en cuanto el documento se recibe; se retira la reacción al procesar o descartar.",
+        "- [erp] **Revisión de duplicados al exportar**: enseña el número real del documento del ERP y marca cuando solo es parecido; un abono (RENS…) ya no se confunde con la factura (ENS…) del mismo número.",
+        "- [general] **Instalador de Mac**: su prueba automática recorre además el asistente de configuración en Chrome de macOS (acceso, cambio de la contraseña inicial y todos los pasos).",
+        "## Antes de actualizar",
+        "- Nada especial.",
+        "Pruebas: 1.585, todas correctas. Asistente recorrido entero en Edge (Windows) y en Chrome (macOS)."
+      ]
+    },
     {
       "version": "1.1.11",
       "published_at": "2026-12-16T09:29:46Z",
