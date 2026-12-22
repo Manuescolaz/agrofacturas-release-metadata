@@ -2,7 +2,7 @@
   "schema_version": 1,
   "_que_es": "Metadatos PÚBLICOS y SANEADOS de las versiones de Agrofacturas. No contiene código, paquetes, enlaces de descarga ni datos de ningún cliente.",
   "producto": "agrofacturas",
-  "generado": "2026-12-22T12:31:40.721Z",
+  "generado": "2026-12-22T12:32:13.444Z",
   "latest": "1.1.13",
   "releases": [
     {
@@ -16,7 +16,7 @@
         "- [whatsapp] **Audios escritos**: las notas de voz se guardan, se escuchan y se pasan a texto en el propio equipo, sin enviarlas fuera (necesita las herramientas de transcripción instaladas aparte).",
         "- [whatsapp] **ADMIN › Agente WhatsApp**: qué se hace con cada propuesta y cuánto cuesta, y «Cómo contestamos», con las cifras de cómo responde la oficina.",
         "- [email] **Pantalla de Correo**: el buzón de las facturas agrupado en conversaciones, con responder, reenviar y redactar. El buzón se abre solo para leer: no se marca, mueve ni borra nada.",
-        "- [accesos-socios] **Credenciales socios**: usuario y contraseña de cada socio en otras aplicaciones, con importación y exportación en Excel y registro de quién las ve.",
+        "- [general] **Credenciales socios**: usuario y contraseña de cada socio en otras aplicaciones, con importación y exportación en Excel y registro de quién las ve.",
         "- [vida-laboral] **Organismos**: certificados de situación censal y de IAE de Hacienda.",
         "- [previsiones] **Previsiones socios**: enviar al socio un WhatsApp con su previsión desde su ficha emergente, editable antes de enviarlo.",
         "## Mejoras",
@@ -31,7 +31,7 @@
         "## Antes de actualizar",
         "- **El tema pasa a ser «Tinta»** en todas las instalaciones.",
         "- **WhatsApp, Correo y Credenciales socios no se conceden solos**: hay que dar el permiso a cada persona en Usuarios. Credenciales socios es además un módulo apagado de fábrica.",
-        "- **Las contraseñas de Credenciales socios se guardan sin cifrar** en la base de datos y, por tanto, también en su copia de seguridad: conviene limitar quién entra en esa carpeta.",
+        "- **Copias de seguridad**: limitar quién entra en su carpeta; con Credenciales socios en uso, la copia incluye también esos datos.",
         "- **Facturación de ventas**: revisar la fecha y las cuentas antes de generar, porque el programa ya no obliga a que la fecha sea la de hoy ni pide las cuentas.",
         "- La base de datos se amplía sola al arrancar; no se pierde nada.",
         "Pruebas: 1.693, todas correctas. Asistente de configuración recorrido entero en Edge (Windows); el instalador de Windows, instalado y abierto en una carpeta de prueba."
